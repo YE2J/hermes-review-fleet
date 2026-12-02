@@ -1,0 +1,35 @@
+# NOTICE
+
+本仓（hermes-review-fleet）的技能内容为独立编写。
+
+## 运行时依赖
+
+本仓的 skills 面向 [Hermes Agent](https://github.com/NousResearch/hermes-agent)
+(MIT License, Copyright (c) 2025 Nous Research) 运行，依赖其：
+
+- SKILL.md frontmatter 格式（`name` / `description` / `metadata.hermes.related_skills`）
+- `hermes kanban` 看板 CLI
+- `hermes profile` / `hermes config` 多 profile 多厂商模型配置
+- `hermes moa` 原生多模型圆桌
+
+## 改编来源
+
+本仓**不包含**任何 Hermes 官方 skill 的复制品或改写版。逐文件核对结果：
+
+- 与 `~/.hermes/hermes-agent/skills/` 下 240 个官方 markdown 文件的全量相似度比对，
+  **最高相似度 < 0.60**（`difflib.SequenceMatcher`），无完全相同文件（SHA1 全异）。
+- 本仓每个 skill 均为独立编写，官方 skill `hermes-agent`（MIT）**未**被包含或改写。
+
+## 第三方引用
+
+- `skills/autonomous-ai-agents/multi-model-orchestration/` 中「五阶段覆盖检查」一节
+  的方法论依据来自公开论文：
+  *Agentic Quantitative Trading: A Survey of Workflows, Systems, and Evaluation*
+  (arXiv:2608.31041)。文中引用的 20 个系统与 15 个基准均为该论文的公开综述内容。
+- `skills/autonomous-ai-agents/deepseek-review-seat/` 讨论跨厂商复核策略，
+  涉及的模型厂商名称仅作示例，不代表任何厂商背书。
+
+## 商标
+
+Hermes、Nous Research、各模型厂商名称归各自所有者所有。本仓为独立项目，
+与上述任何组织无隶属或背书关系。
